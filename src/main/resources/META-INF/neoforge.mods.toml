@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "playertracker"
+version = "1.1.0"
+displayName = "Player Tracker & Block Finder (client)"
+description = "Client-side utilities: live action bar compass to other players, and a block finder that points at the nearest matching block in loaded chunks. No server install needed."
+
+[[dependencies.playertracker]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.playertracker]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "CLIENT"
